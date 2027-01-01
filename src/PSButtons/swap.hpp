@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (C) 2026 gfgerard and the PSButtons contributors
+// Additional permissions under GNU GPL version 3 section 7: see COPYING.md
+
 #pragma once
 // The PSButtons engine: finds where a game keeps its gamepad prompt art and points the Xbox side at the
 // PlayStation art the game already ships, or at our own icons for the buttons it ships none for. No platform value is changed (that also flips menus to console mode).

@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (C) 2026 gfgerard and the PSButtons contributors
+// Additional permissions under GNU GPL version 3 section 7: see COPYING.md
+
 // PSButtons entry point. Loaded as dsound.dll or winhttp.dll by the game exe (static import, so DllMain runs on the
 // main thread, which in Unreal is the game thread). Like GyroUE it patches the game modules' imports of PeekMessageW:
 // the call that finds the message queue empty marks the end of Unreal's per-frame pump on the game thread, which is

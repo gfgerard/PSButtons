@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 gfgerard and the PSButtons contributors
+# Additional permissions under GNU GPL version 3 section 7: see COPYING.md
+
 # Configures (if needed) and builds PSButtons (dsound.dll) and the offline glyph test.
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"

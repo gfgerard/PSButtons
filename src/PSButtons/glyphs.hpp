@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (C) 2026 gfgerard and the PSButtons contributors
+// Additional permissions under GNU GPL version 3 section 7: see COPYING.md
+
 #pragma once
 // Classifies asset/field/row names as Xbox or PlayStation controller glyphs and pairs them by button position
 // (A = Cross, B = Circle, X = Square, Y = Triangle, LB = L1, ... View/Back = Share/Create, else the touchpad).

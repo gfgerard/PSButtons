@@ -1,3 +1,7 @@
+-- SPDX-License-Identifier: GPL-3.0-or-later
+-- Copyright (C) 2026 gfgerard and the PSButtons contributors
+-- Additional permissions under GNU GPL version 3 section 7: see COPYING.md
+
 -- PromptTrace: debug-only UE4SS mod. Logs which textures and visibility the game applies to prompt widgets,
 -- so a test can tell what icon is on screen without reading pixels. Not shipped with any game profile.
 

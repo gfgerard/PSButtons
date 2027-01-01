@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 gfgerard and the PSButtons contributors
+# Additional permissions under GNU GPL version 3 section 7: see COPYING.md
+
 # Installs (or removes) the built PSButtons into a game's Binaries\Win64 folder.
 # Usage: tools/deploy.sh "<game>/<Project>/Binaries/Win64" [remove]
 #        PROXY=winhttp.dll tools/deploy.sh ...   (if dsound.dll is taken by another mod)

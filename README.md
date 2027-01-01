@@ -69,7 +69,8 @@ The version lives in `project()` in `src/PSButtons/CMakeLists.txt`.
 
 ## License
 
-PSButtons is licensed under the GNU General Public License v3.0: see [LICENSE](LICENSE).
+PSButtons is licensed under the GNU General Public License v3.0 or later, with additional permissions for
+loading it into games: see [COPYING.md](COPYING.md) and [LICENSE](LICENSE).
 
 MinHook is licensed under the BSD 2-Clause license: see
 [third_party/minhook-1.3.4/LICENSE.txt](third_party/minhook-1.3.4/LICENSE.txt).

@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 gfgerard and the PSButtons contributors
+# Additional permissions under GNU GPL version 3 section 7: see COPYING.md
+
 # Builds PSButtons and packs the installable release zip: build/release/PSButtons-v<version>.zip
 # (version from project() in src/PSButtons/CMakeLists.txt). Extract the zip into the game's
 # <Project>/Binaries/Win64 folder: it holds dsound.dll and the PSButtons folder, the same files
@@ -25,7 +29,7 @@ cp "$ROOT"/src/PSButtons/icons/*.png "$STAGE/PSButtons/icons/"
 cp "$ROOT/third_party/minhook-1.3.4/LICENSE.txt" "$STAGE/PSButtons/licenses/MinHook-LICENSE.txt"  # linked into dsound.dll
 # Our own license and user docs, once they exist in the repo root.
 [ -f "$ROOT/LICENSE" ] && cp "$ROOT/LICENSE" "$STAGE/PSButtons/licenses/PSButtons-LICENSE.txt"
-for doc in README TROUBLESHOOTING CREDITS; do
+for doc in README COPYING TROUBLESHOOTING CREDITS; do
   [ -f "$ROOT/$doc.md" ] && cp "$ROOT/$doc.md" "$STAGE/PSButtons/$doc.md"
 done
 

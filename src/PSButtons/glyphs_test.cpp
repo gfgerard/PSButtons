@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (C) 2026 gfgerard and the PSButtons contributors
+// Additional permissions under GNU GPL version 3 section 7: see COPYING.md
+
 // Offline check of the glyph classifier on texture/field/row names seen in real games (see MODLOG.md).
 #include "glyphs.hpp"
 

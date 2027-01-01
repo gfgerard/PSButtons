@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (C) 2026 gfgerard and the PSButtons contributors
+// Additional permissions under GNU GPL version 3 section 7: see COPYING.md
+
 #pragma once
 // Unreal Engine 3 (64-bit) support. UE3 has no widgets or DataTables to patch: its Scaleform menus show icons through text
 // tags ("<IMG src='xbox360_A'>") that come from a table of the engine's UIDataStore_StringAliasMap class. The table holds

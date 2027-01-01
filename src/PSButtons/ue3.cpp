@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (C) 2026 gfgerard and the PSButtons contributors
+// Additional permissions under GNU GPL version 3 section 7: see COPYING.md
+
 // Unreal Engine 3 (64-bit): rewrites the Xbox icon tags of UIDataStore_StringAliasMap.MenuInputMapArray in memory.
 // Everything is found at run time by shape or by name; nothing is per game:
 // - GObjects: a TArray<UObject*> in the exe's writable data whose first objects hold their own index.

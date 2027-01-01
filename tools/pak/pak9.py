@@ -1,3 +1,7 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 gfgerard and the PSButtons contributors
+# Additional permissions under GNU GPL version 3 section 7: see COPYING.md
+
 """Minimal reader for unencrypted pak v8/v9 (legacy index). list | extract <regex> <outdir>"""
 import sys, struct, os, re, zlib
 def fstr(b, o):

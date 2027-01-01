@@ -39,8 +39,9 @@ dead ends too.
 - Never touch an object that `ue::is_dying`, and re-check `alive()` for anything kept from one frame to the next.
 - FName text shows whichever casing was registered first: look functions and parameters up with `find_function` / `find_param`.
 - Memory the engine will free (a longer FString) must come from the engine's allocator, never from ours.
-- PSButtons is GPL-3.0, like Gyro4All: Gyro4All code may be copied here, marked at the top like the GyroUE files. Code from
-  GyroUE (MIT) and MinHook (BSD-2) keeps its own license: keep their notices.
+- PSButtons is GPL-3.0-or-later with the section 7 permissions in `COPYING.md`, like Gyro4All: Gyro4All code may be copied
+  here, marked at the top like the GyroUE files. Every source file starts with the SPDX header (`tools/gen_proxy.py` writes it
+  into the generated files). MinHook (BSD-2) keeps its own license.
 - Keep the scan sliced (about half a millisecond per frame): big games have 200 000 objects.
 
 ## Tooling

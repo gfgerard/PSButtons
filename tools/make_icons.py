@@ -1,3 +1,7 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 gfgerard and the PSButtons contributors
+# Additional permissions under GNU GPL version 3 section 7: see COPYING.md
+
 """Draws PSButtons' own PlayStation button icons (src/PSButtons/icons/*.png), used in games that ship none.
 
 Everything is drawn from lines and polygons here (letters too), so the set carries no font or third-party art. White

@@ -1,0 +1,31 @@
+// Windows version resource (Properties > Details). Configured by CMake from project(PSButtons VERSION ...),
+// so the version still lives only in CMakeLists.txt.
+#include <winver.h>
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION     @PROJECT_VERSION_MAJOR@,@PROJECT_VERSION_MINOR@,@PROJECT_VERSION_PATCH@,0
+ PRODUCTVERSION  @PROJECT_VERSION_MAJOR@,@PROJECT_VERSION_MINOR@,@PROJECT_VERSION_PATCH@,0
+ FILEFLAGSMASK   VS_FFI_FILEFLAGSMASK
+ FILEFLAGS       0
+ FILEOS          VOS_NT_WINDOWS32
+ FILETYPE        VFT_DLL
+ FILESUBTYPE     VFT2_UNKNOWN
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "FileDescription",  "PSButtons - PlayStation button prompts for Unreal Engine games"
+            VALUE "ProductName",      "PSButtons"
+            VALUE "FileVersion",      "@PROJECT_VERSION@"
+            VALUE "ProductVersion",   "@PROJECT_VERSION@"
+            VALUE "InternalName",     "PSButtons"
+            VALUE "OriginalFilename", "dsound.dll"
+            VALUE "LegalCopyright",   "MIT License"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END

@@ -1,0 +1,26 @@
+# Game files and extracted assets: never commit
+*.pak
+*.utoc
+*.ucas
+*.uasset
+*.uexp
+*.ubulk
+extract/
+
+# Binaries, builds and third-party archives (UE4SS is bundled at package time)
+dist/
+build/
+third_party/*
+!third_party/minhook-1.3.4/
+*.dll
+*.pdb
+*.exe
+*.rar
+*.zip
+*.7z
+*.bak
+
+# Editor / OS
+.vs/
+.vscode/
+Thumbs.db

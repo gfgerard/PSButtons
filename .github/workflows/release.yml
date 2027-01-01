@@ -1,0 +1,52 @@
+# Manual release: Actions > Release > Run workflow. Builds the version in project() of src/PSButtons/CMakeLists.txt (bump
+# it and push first: this workflow never changes the version) and creates a DRAFT release v<version> with the zip and
+# SHA256SUMS.txt. Review the generated notes on GitHub and press Publish; the tag is created then.
+name: Release
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: windows-2025
+    defaults:
+      run:
+        shell: bash
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Read and check the version
+        run: |
+          version="$(sed -nE 's/^project\(PSButtons VERSION ([0-9.]+).*/\1/p' src/PSButtons/CMakeLists.txt)"
+          [ -n "$version" ] || { echo "::error::no version in project() of src/PSButtons/CMakeLists.txt"; exit 1; }
+          tag="$(git ls-remote --tags origin "refs/tags/v$version")"
+          if [ -n "$tag" ]; then
+            echo "::error::tag v$version already exists: bump the version in src/PSButtons/CMakeLists.txt"; exit 1
+          fi
+          if gh release view "v$version" >/dev/null 2>&1; then
+            echo "::error::a release v$version (maybe a draft) already exists"; exit 1
+          fi
+          echo "VERSION=$version" >> "$GITHUB_ENV"
+
+      - name: Build and package
+        run: bash tools/package.sh
+
+      - name: Run the glyph test
+        run: build/PSButtons/Release/glyphs_test.exe
+
+      - name: Create the draft release
+        working-directory: build/release
+        run: |
+          sha256sum --text "PSButtons-v$VERSION.zip" > SHA256SUMS.txt
+          gh release create "v$VERSION" --draft --generate-notes --target "$GITHUB_SHA" \
+            --title "PSButtons v$VERSION" "PSButtons-v$VERSION.zip" SHA256SUMS.txt

@@ -7,6 +7,9 @@
 *.ubulk
 extract/
 
+# Per-game UE4SS prototypes: kept locally, not published
+games/
+
 # Binaries, builds and third-party archives (UE4SS is bundled at package time)
 dist/
 build/

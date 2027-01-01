@@ -24,7 +24,7 @@ mkdir -p "$STAGE/PSButtons/icons"
 cp "$ROOT"/src/PSButtons/icons/*.png "$STAGE/PSButtons/icons/"
 cp "$ROOT/third_party/minhook-1.3.4/LICENSE.txt" "$STAGE/PSButtons/licenses/MinHook-LICENSE.txt"  # linked into dsound.dll
 # Our own license and user docs, once they exist in the repo root.
-[ -f "$ROOT/LICENSE.txt" ] && cp "$ROOT/LICENSE.txt" "$STAGE/PSButtons/licenses/PSButtons-LICENSE.txt"
+[ -f "$ROOT/LICENSE" ] && cp "$ROOT/LICENSE" "$STAGE/PSButtons/licenses/PSButtons-LICENSE.txt"
 for doc in README TROUBLESHOOTING CREDITS; do
   [ -f "$ROOT/$doc.md" ] && cp "$ROOT/$doc.md" "$STAGE/PSButtons/$doc.md"
 done

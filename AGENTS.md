@@ -4,9 +4,9 @@ This file provides guidance to AI coding agents when working with code in this r
 
 ## Project
 
-PSButtons (PSButtonsUE until v0.2) is a reusable UE4/UE5 mod that replaces Xbox controller prompts with PS5 DualSense prompts
+PSButtons reusable mod that replaces Xbox controller prompts with Playstation controller prompts
 in games that don't support that controller on PC. One proxy DLL works for every game: it points the game's icon references
-at the PlayStation art the game ships, or at our own icons for buttons it ships none for. Older MODLOG entries say PSButtonsUE.
+at the PlayStation art the game ships, or at our own icons for buttons it ships none for.
 
 `MODLOG.md` is the running journal and the source of truth for paths, asset names, findings and next
 steps. Read it first. Record every new finding there (exact class, function and asset paths), and record
@@ -27,7 +27,7 @@ dead ends too.
   `log.*` are copied from GyroUE (marked at the top); keep changes there minimal and marked.
 - `src/PSButtons/ue3.cpp`: Unreal Engine 3 games (chosen by their `CookedPC*` folder); everything else in `src/` is UE4/UE5.
 - `src/PSButtons/icons/`: our own PlayStation icons (PNG), drawn by `tools/make_icons.py`; edit the script, not the files.
-- `games/<Game>/`: per-game UE4SS Lua mods, settings and deploy scripts (prototypes and fallbacks).
+- `games/<Game>/`: per-game UE4SS Lua mods, settings and deploy scripts (prototypes and fallbacks). Local only: ignored by git.
 - `tools/`: `build.sh` (CMake via Visual Studio), `package.sh` (release zip `build/release/PSButtons-v<version>.zip`, version from `project()` in `src/PSButtons/CMakeLists.txt`), `deploy.sh "<Win64>" [remove]`, `gen_proxy.py` (regenerates the proxy exports
   from System32), `exports.py`, `pak/pak9.py`.
 - `third_party/minhook-1.3.4/`: vendored (BSD-2).
@@ -39,7 +39,8 @@ dead ends too.
 - Never touch an object that `ue::is_dying`, and re-check `alive()` for anything kept from one frame to the next.
 - FName text shows whichever casing was registered first: look functions and parameters up with `find_function` / `find_param`.
 - Memory the engine will free (a longer FString) must come from the engine's allocator, never from ours.
-- PSButtons is MIT and Gyro4All is GPL-3: reuse its findings, don't copy its code here.
+- PSButtons is GPL-3.0, like Gyro4All: Gyro4All code may be copied here, marked at the top like the GyroUE files. Code from
+  GyroUE (MIT) and MinHook (BSD-2) keeps its own license: keep their notices.
 - Keep the scan sliced (about half a millisecond per frame): big games have 200 000 objects.
 
 ## Tooling

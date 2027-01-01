@@ -20,8 +20,9 @@ are modified.
 | Terminator: Resistance | UE 4.25 | Menu and in-game prompts |
 | Luto | UE 5.5 | Prompts in game |
 | Severed Steel Demo | UE 4.27 | Tutorial and menu prompts |
-| Witchfire | UE 4.27 | Menu prompts with PSButtons' own icons (in-game HUD not checked yet) |
-| Borderlands GOTY Enhanced | UE 3 | Main menu prompts (in game not checked yet) |
+| Witchfire | UE 4.27 | Menu prompts with PSButtons' own icons + in-game HUD |
+| Borderlands GOTY Enhanced | UE 3 | Main menu and in game |
+| It takes two | UE 4 | Prompts in menu and in-game for the two controllers over Bluetooth & Steam input  |
 
 Other games may work as well. Single-player games without anti-cheat only.
 
